@@ -1,0 +1,10 @@
+# Ignorar todo
+*
+
+# Excepciones - Lo que SÍ queremos subir
+!README.txt
+!.gitignore
+!/Tests semana 1/
+!/Tests semana 1/**
+!/Tests semana 2/
+!/Tests semana 2/**
